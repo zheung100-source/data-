@@ -1,0 +1,21 @@
+SYSTEM = 5Cr 110 bader
+ENCUT = 450
+PREC = Medium
+EDIFF = 1E-5
+EDIFFG = -0.01
+
+ALGO = Fast
+LREAL = Auto
+ISTART = 0
+ICHARG = 2
+IBRION = -1
+ISMEAR = 1
+SIGMA = 0.2
+
+NSW = 0
+NELMIN = 4
+NELM = 100
+ISIF = 2
+LWAVE = .True.
+LCHARG = .True.
+LAECHG = .True.
